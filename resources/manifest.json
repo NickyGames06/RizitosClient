@@ -1,3 +1,49 @@
 {
-  "files": []
+  "files": [
+    {
+      "path": "config/fancymenu/assets/logo.icns",
+      "url": "https://raw.githubusercontent.com/NickyGames06/RizitosClient/main/resources/config/fancymenu/assets/logo.icns",
+      "sha256": "3e4210fc956e097571ff7738de7b0c1e81f7701c12455e2e53f448dc8faae825"
+    },
+    {
+      "path": "config/fancymenu/assets/logo.png",
+      "url": "https://raw.githubusercontent.com/NickyGames06/RizitosClient/main/resources/config/fancymenu/assets/logo.png",
+      "sha256": "91d3b90ae25e52110fb7ecfc4365c0fd75547399b52223819234e1fac4e186ac"
+    },
+    {
+      "path": "config/fancymenu/assets/logo_16.png",
+      "url": "https://raw.githubusercontent.com/NickyGames06/RizitosClient/main/resources/config/fancymenu/assets/logo_16.png",
+      "sha256": "d1511087772e66fb8ae0628cd7c39dee0a23ab0f4b0ad4a4d03548cd15f113cf"
+    },
+    {
+      "path": "config/fancymenu/assets/minecraft_title.png",
+      "url": "https://raw.githubusercontent.com/NickyGames06/RizitosClient/main/resources/config/fancymenu/assets/minecraft_title.png",
+      "sha256": "b0c9213e23da128916d6556a5f17170ff3332d85813b6da389fff850623cd85e"
+    },
+    {
+      "path": "config/fancymenu/assets/proyecto_nuevo_1.png",
+      "url": "https://raw.githubusercontent.com/NickyGames06/RizitosClient/main/resources/config/fancymenu/assets/proyecto_nuevo_1.png",
+      "sha256": "76ad11f1c2d4a94a996cc1e177399fbea8a4c8bba634e146b3e6a84d39349390"
+    },
+    {
+      "path": "config/fancymenu/customizablemenus.txt",
+      "url": "https://raw.githubusercontent.com/NickyGames06/RizitosClient/main/resources/config/fancymenu/customizablemenus.txt",
+      "sha256": "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
+    },
+    {
+      "path": "config/fancymenu/customization/title_screen_layout.txt",
+      "url": "https://raw.githubusercontent.com/NickyGames06/RizitosClient/main/resources/config/fancymenu/customization/title_screen_layout.txt",
+      "sha256": "01812bc793ac4ff0f56e6a29961434ab728d58c3fa867977c1b7aef8422886c4"
+    },
+    {
+      "path": "config/fancymenu/custom_gui_screens.txt",
+      "url": "https://raw.githubusercontent.com/NickyGames06/RizitosClient/main/resources/config/fancymenu/custom_gui_screens.txt",
+      "sha256": "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
+    },
+    {
+      "path": "config/fancymenu/options.txt",
+      "url": "https://raw.githubusercontent.com/NickyGames06/RizitosClient/main/resources/config/fancymenu/options.txt",
+      "sha256": "4f511af9e098d37d82bfcbca933eadc8bb54ae50ccc0585c5b570f0260e19211"
+    }
+  ]
 }
