@@ -5,7 +5,7 @@ Launcher oficial de Rizitos Server.
 ## Características
 
 - Minecraft 1.21.1 Fabric.
-- Modpack personalizado de 59 mods.
+- Modpack personalizado de 60 mods.
 - Instalación automática de Java 21.
 - Autenticación con Microsoft.
 - Menú personalizado.
